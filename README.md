@@ -4,14 +4,20 @@
 
 Working papers and reproducibility material. These are preliminary calculations, not peer-reviewed results. The texts were developed with substantial AI assistance. Human scientific review, independent replication and literature checks remain open. The public record applies to the specific statements in the linked versions. It does not assert discovery priority.
 
-## Research notes
+## Start here
+
+[Which energy level should be doubled?](01-doublets.pdf) compares three-state memories. Pages 3–9 give a recovery result and distinguish the number of classical outcomes a decoder can use. The single-bit optimum is open. Pages 1–2 concern a different decision problem. Keep the two tests separate.
+
+[Which phase differences survive a limited quantum memory?](05-phases.pdf) supplies the delayed-information model and its bounds. [Products of response matrices](04-matrix-products.pdf) isolates a matrix comparison under explicit constraints. It assumes the response model and does not establish a physical realization.
+
+## Further research notes
 
 - [What Does It Cost to Return a Quantum Clock?](02-clock.pdf) examines a three-time reading task and the cost of restoring the clock. Its results depend on the specified reading and return conditions.
 - [How far apart should two averaging radii be?](03-radii.pdf) studies the conditioning of two normalized ball averages and sensitivity to the available calibration. The kernel is an input to the mathematical problem.
 - [Une portée gravitationnelle lue sur trois temps de retour](06-echo.pdf) derives a conditional estimator for a static, weak-field model with a material reader.
 - [Six échos pour distinguer la portée du retard du lecteur](07-six-echoes.pdf) tests the sensitivity of the preceding estimator to a shared nonlinear timing response. Chapter VI in this supplement refers to the preceding three-return note.
 
-The working PDFs retain their original draft labels. Their presence here is intentional. Numerical examples use synthetic data. None of the notes reports an experimental observation or a derivation of the unique law of gravity.
+Some working PDFs retain draft labels from preparation. Their presence here is intentional. These calculations have been compared with earlier and contemporary work. A self-contained proof does not imply independent historical discovery. Bibliographies remain provisional. Numerical examples use synthetic data. None of the notes reports an experimental observation or a derivation of the unique law of gravity.
 
 ## Reproduction
 
