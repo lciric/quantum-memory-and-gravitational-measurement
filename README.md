@@ -10,6 +10,8 @@ Working papers and reproducibility material. These are preliminary calculations,
 
 [Which phase differences survive a limited quantum memory?](05-phases.pdf) supplies the delayed-information model and its bounds. [Products of response matrices](04-matrix-products.pdf) isolates a matrix comparison under explicit constraints. It assumes the response model and does not establish a physical realization.
 
+[One bit at an unknown deadline](08-deadline.pdf) asks how large a reversible memory must be to identify a hidden bit at any of N possible deadlines with the same measurement. The exact dimension bound and the error bound for a specified cyclic realization have different scopes. Run [verify.py](checks/deadline/verify.py) with Python 3 to reproduce the finite examples.
+
 ## Further research notes
 
 - [What Does It Cost to Return a Quantum Clock?](02-clock.pdf) examines a three-time reading task and the cost of restoring the clock. Its results depend on the specified reading and return conditions.
