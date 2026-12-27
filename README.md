@@ -18,6 +18,10 @@ Working papers and reproducibility material. These are preliminary calculations,
 
 [**Quand aucun rayon ne convient**](10-rayon.pdf) applies that bound to a spherical shell under explicit assumptions on its equilibrium curve, radial stability, material regularity and conserved generator. The two numerical exclusions are conditional predictions for this model. Run [the rational checks](checks/rayon/rayons.py) with Python 3.
 
+## Recovery before the next arrival
+
+[**When must a recovery device have room for an error?**](11-sequential.pdf) gives a finite recursion for the best joint entanglement fidelity with independent orthogonal errors and energy-conserving recovery. A separate two-arrival example uses correlated errors. It distinguishes delivering each block on time from returning the pair at the end. Run [the small-instance checks](checks/sequential/sequential.py) with Python 3 and NumPy.
+
 ## Further research notes
 
 - [What Does It Cost to Return a Quantum Clock?](02-clock.pdf) examines a three-time reading task and the cost of restoring the clock. Its results depend on the specified reading and return conditions.
