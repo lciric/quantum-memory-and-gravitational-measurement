@@ -12,6 +12,12 @@ Working papers and reproducibility material. These are preliminary calculations,
 
 [One bit at an unknown deadline](08-deadline.pdf) asks how large a reversible memory must be to identify a hidden bit at any of N possible deadlines with the same measurement. The exact dimension bound and the error bound for a specified cyclic realization have different scopes. Run [verify.py](checks/deadline/verify.py) with Python 3 to reproduce the finite examples.
 
+## Reliable observations
+
+[**Reliable phase reading after every history**](09-history.pdf) bounds the initial charge distribution of a reference that supports repeated ternary phase readings. The guarantee applies after every positive-probability history of successes and failures. The proof allows a collective readout. Run [the finite checks](checks/history/controle.py) with Python 3 and NumPy.
+
+[**Quand aucun rayon ne convient**](10-rayon.pdf) applies that bound to a spherical shell under explicit assumptions on its equilibrium curve, radial stability, material regularity and conserved generator. The two numerical exclusions are conditional predictions for this model. Run [the rational checks](checks/rayon/rayons.py) with Python 3.
+
 ## Further research notes
 
 - [What Does It Cost to Return a Quantum Clock?](02-clock.pdf) examines a three-time reading task and the cost of restoring the clock. Its results depend on the specified reading and return conditions.
